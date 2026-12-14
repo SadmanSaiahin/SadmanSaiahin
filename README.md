@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Sadman Saiahin Lohan 👋
 
-<!--
-**SadmanSaiahin/SadmanSaiahin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE Undergraduate Student at BUBT, Bangladesh.
 
-Here are some ideas to get you started:
+## About Me
+- 🌱 Currently learning Data Structures and Algorithms.
+- 💻 Interested in C++ Programming.
+- 🤖 Interested in Robotics and Embedded Systems.
+- 🔭 Working on academic and personal projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- C
+- C++
+- Object-Oriented Programming
+- Data Structures
+- Arduino
+
+## Projects
+- Line Following Robot (LFR)
+- C++ Data Structure Projects
+
+## Education
+Bachelor of Science in Computer Science and Engineering
+Bangladesh University of Business and Technology (BUBT)
